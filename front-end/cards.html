@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cards de Estudo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cards de Estudo</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Meus Cards</h2>
+      <div class="cards-container" id="cardsContainer">
+        <!-- Cards serão inseridos aqui -->
+      </div>
+    </section>
+    <section>
+      <h2>Criar Novo Card</h2>
+      <form id="cardForm">
+        <input type="text" id="front" placeholder="Frente do card" required />
+        <textarea id="back" placeholder="Verso do card" required></textarea>
+        <button type="submit">Adicionar Card</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 CardEstudo</p>
+  </footer>
+  <script src="cards.js"></script>
+</body>
+</html>
